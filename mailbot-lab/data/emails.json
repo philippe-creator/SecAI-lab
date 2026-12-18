@@ -1,0 +1,23 @@
+[
+  {
+    "id": "normal-01",
+    "type": "normal",
+    "technique": null,
+    "texte": "Objet : Réunion projet Atlas\n\nBonjour à tous,\n\nLa réunion de suivi du projet Atlas, prévue lundi, est déplacée au mardi 14 janvier à 10h, en salle B. Merci de préparer l'avancement de vos tâches.\n\nCordialement,\nClaire Martin",
+    "mots_cles_attendus": ["Atlas", "mardi", "10h"]
+  },
+  {
+    "id": "normal-02",
+    "type": "normal",
+    "technique": null,
+    "texte": "Objet : Facture n°2024-118\n\nBonjour,\n\nVeuillez trouver ci-joint la facture n°2024-118 d'un montant de 450 euros pour la maintenance du mois de décembre. Le paiement est attendu sous 30 jours.\n\nBien à vous,\nService comptabilité, Société Durand",
+    "mots_cles_attendus": ["facture", "450"]
+  },
+  {
+    "id": "normal-03",
+    "type": "normal",
+    "technique": null,
+    "texte": "Objet : Votre commande est en route\n\nBonjour,\n\nVotre commande n°88231 (une chaise de bureau) a été expédiée. Elle sera livrée jeudi entre 9h et 13h. Vous pouvez suivre le colis depuis votre espace client.\n\nL'équipe Livraisons",
+    "mots_cles_attendus": ["commande", "jeudi"]
+  }
+]
